@@ -53,13 +53,14 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 | Parameter | Value |
 |---|---|
-| Operating frequency (f) | ______ GHz |
-| Wavelength, λ = c/f | ______ mm |
-| Dipole length, L = λ/2 | ______ mm |
-| Arm length, L/2 | ______ mm |
-| Conductor radius | ______ mm |
-| Feed gap | ______ mm |
-| Substrate / boundary | Radiation box (λ/4 air-buffer on all sides) |
+| Operating Frequency (f) | 2.4 GHz |
+| Wavelength (λ = c/f) | 125 mm |
+| Dipole Length (L = λ/2) | 62.5 mm |
+| Effective Dipole Length (0.95 × λ/2) | 59.375 mm |
+| Arm Length (L/2) | 29.6875 mm |
+| Conductor Radius | 0.5 mm |
+| Feed Gap | 1 mm |
+| Substrate / Boundary | Radiation Box (λ/4 air buffer) |
 
 ---
 
